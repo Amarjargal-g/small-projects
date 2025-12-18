@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-self: center;
+   
+}
+.container{
+    background-color: #dfdfe2;
+    width: 500px;
+    height: 300px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    
+
+}
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    color: #0a0a23}
+ .text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ }
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    font-size: 20px;
+   
+
+}
+button{
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: transparent;
+    padding: 2px 5px;
+    
+}
